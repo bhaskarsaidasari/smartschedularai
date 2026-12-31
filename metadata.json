@@ -1,0 +1,6 @@
+{
+  "name": "SmartSched AI",
+  "description": "Role-based academic scheduling, leave management, substitution, and credential governance platform for students, faculty, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
